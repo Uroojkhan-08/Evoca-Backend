@@ -1,0 +1,65 @@
+# ─────────────────────────────────────────────────────────────
+# EVOCA Backend — Python Dependencies
+# ─────────────────────────────────────────────────────────────
+
+# Core Framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# Database – PostgreSQL (relational store)
+sqlalchemy==2.0.30
+alembic==1.13.1
+asyncpg==0.29.0
+psycopg2-binary==2.9.9
+
+# Vector Database – IrisDB / ChromaDB (local dev fallback)
+irisdb==0.1.0           # swap to chromadb==0.5.0 for local dev
+# chromadb==0.5.0
+
+# Auth & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.1
+
+# AI / ML Pipeline
+openai==1.30.1           # GPT-4o for chatbot
+openai-whisper==20231117 # Speech-to-text (Whisper)
+transformers==4.41.2     # Qwen image-to-text
+torch==2.3.0             # PyTorch backend for transformers
+torchvision==0.18.0
+Pillow==10.3.0           # Image handling
+opencv-python==4.9.0.80  # Face detection (OpenCV + Haar/DNN)
+numpy==1.26.4
+deepface==0.0.92         # CNN-based face recognition
+
+# File Storage
+boto3==1.34.110          # AWS S3 (production)
+aiofiles==23.2.1
+
+# Audio
+pydub==0.25.1
+soundfile==0.12.1
+
+# HTTP / Async
+httpx==0.27.0
+aiohttp==3.9.5
+
+# Validation & Serialization
+pydantic==2.7.1
+pydantic-settings==2.2.1
+email-validator==2.1.1
+
+# Utilities
+python-dateutil==2.9.0
+tenacity==8.3.0          # Retry logic
+structlog==24.1.0        # Structured logging
+celery==5.4.0            # Async task queue
+redis==5.0.4             # Celery broker + cache
+flower==2.0.1            # Celery monitoring
+
+# Testing
+pytest==8.2.0
+pytest-asyncio==0.23.6
+httpx==0.27.0
+faker==25.0.0
